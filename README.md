@@ -35,3 +35,5 @@ GitHub Pages настроен на GitHub Actions. Workflow публикации
 ## Figma и паспорт
 
 Figma: https://www.figma.com/design/H4fdmKFVfhBU8Oft1dKtp6 . Создана библиотека компонентов и заведены desktop/mobile frames. Дальнейшая композиция экранов и Inspect-спецификация ограничены лимитом Figma MCP Starter. В `FINAL/PASSPORT.DOCX` честно отмечены недостающие скриншоты и проверки.
+
+Попытка открыть W3C Validator остановилась на странице Cloudflare anti-bot; результат валидации не получен. В паспорте это отмечено как незавершённая проверка.
