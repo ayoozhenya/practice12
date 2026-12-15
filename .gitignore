@@ -1,4 +1,16 @@
+# macOS
 .DS_Store
-__MACOSX/
-*.zip
+.AppleDouble
+.LSOverride
+
+# Editor and OS temporary files
+*.swp
+*.tmp
+*~
+
+# Export and build caches
 node_modules/
+.cache/
+
+# Local previews and temporary output
+.preview/
