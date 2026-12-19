@@ -862,7 +862,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
     min-height:0
   }
   .hero h1 {
-    width:100%;max-width:100%;font-size:clamp(28px,8vw,34px);overflow-wrap:anywhere
+    width:100%;max-width:100%;font-size:clamp(27px,7.2vw,32px);overflow-wrap:anywhere
   }
   .hero-lead {
     font-size:14px
