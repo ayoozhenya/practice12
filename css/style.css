@@ -1,3 +1,4 @@
+/* Основные цвета и размеры сайта */
 :root {
   color-scheme:light;
   --bg:#f4f3ef;
@@ -20,6 +21,7 @@ html {
   scroll-behavior:smooth;
   scroll-padding-top:92px
 }
+/* Базовое оформление страницы */
 body {
   margin:0;
   background:var(--bg);
@@ -1095,4 +1097,16 @@ tfoot th {
 tfoot td {
   text-align:center;
   font-weight:700
+}
+
+/* Состояния ссылок и полей */
+a:active {
+  color:var(--accent)
+}
+input:hover:not(:disabled),select:hover:not(:disabled),textarea:hover:not(:disabled) {
+  border-color:var(--accent)
+}
+input:active:not(:disabled),select:active:not(:disabled),textarea:active:not(:disabled) {
+  border-color:var(--accent);
+  background-color:var(--accent-soft)
 }
