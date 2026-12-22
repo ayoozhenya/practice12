@@ -1,48 +1,46 @@
 # Практическая работа №12 — сайт-портфолио
 
-Учебный сайт-портфолио. Сделан на чистых HTML5, CSS3 и JavaScript без фреймворков и сборщика.
+Адаптивное учебное портфолио на HTML5, CSS3 и JavaScript без фреймворков и сборщика.
 
 ## Запуск
 
-Откройте `index.html` в современном браузере. Для локального HTTP-просмотра подойдёт любой статический сервер, например Live Server для VS Code. Сайт не требует установки зависимостей.
+Откройте `index.html` в браузере или запустите в корне проекта `python3 -m http.server 8000` и перейдите на http://localhost:8000.
 
 ## Структура
 
-- `index.html` — семантическая разметка и содержимое страницы.
-- `css/style.css` — редактируемые стили; `css/style.min.css` — минифицированный вариант.
-- `js/script.js` — редактируемая логика; `js/script.min.js` — минифицированный вариант.
+- `index.html` — разметка сайта.
+- `css/style.css`, `css/style.min.css` — исходные и минифицированные стили.
+- `js/script.js`, `js/script.min.js` — исходная и минифицированная логика.
 - `assets/images/` — SVG-иллюстрации и favicon.
-- `.github/workflows/pages.yml` — публикация в GitHub Pages.
+- `.github/workflows/pages.yml` — публикация сайта через GitHub Actions.
 
 ## Возможности
 
-Каталог проектов поддерживает поиск, фильтры, добавление и удаление карточек, окно подробностей и связь с интерактивной таблицей. Выбор темы сохраняется в браузере. Форма обратной связи валидирует ввод и показывает статус; серверная отправка сообщений не подключена.
+Поиск и фильтрация проектов, добавление и удаление карточек, модальное окно, переключение темы с сохранением, интерактивная таблица и проверка формы обратной связи. Форма показывает результат проверки на странице; серверная отправка не подключена.
 
-Проекты: Quiz App (Flask), Photo Album (PHP, HTML, SQL), ToDo (Python). Профессиональный опыт и достижения не заявляются.
+Учебные проекты — Quiz App на Flask, Photo Album на PHP, HTML и SQL, ToDo на Python.
 
-## Публикация
+## Ссылки
 
-- Репозиторий: https://github.com/ayoozhenya/practice12
-- Сайт: https://ayoozhenya.github.io/practice12/
-- Figma: https://www.figma.com/design/H4fdmKFVfhBU8Oft1dKtp6
+- [GitHub](https://github.com/ayoozhenya/practice12)
+- [GitHub Pages](https://ayoozhenya.github.io/practice12/)
+- [Figma](https://www.figma.com/design/H4fdmKFVfhBU8Oft1dKtp6)
 
-GitHub Pages настроен через GitHub Actions. Последний workflow после HTML-исправлений завершился успешно. Сайт проверен по HTTPS.
+## Проверки
 
-## Финальные проверки
+| Проверка | Результат |
+| --- | --- |
+| Nu HTML Checker | 0 ошибок, 1 предупреждение о поддержке dialog в проверенной версии |
+| Lighthouse Desktop | Performance 100, Accessibility 92, Best Practices 100, SEO 100 |
+| Lighthouse Mobile | Performance 99, Accessibility 92, Best Practices 100, SEO 100 |
+| Chrome DevTools Console | 0 сообщений |
+| JavaScript | node --check без ошибок |
+| Браузеры | Chrome, Safari, Firefox и Edge проверены; Firefox и Edge подтверждены студентом |
 
-- Chrome: проверены viewport 1440×900, 768×1024 и 390×844; мобильный заголовок целиком помещается в экран.
-- Lighthouse 13.6.0 в Chrome: Desktop Performance 100, Accessibility 92, Best Practices 100, SEO 100; Mobile Performance 100, Accessibility 92, Best Practices 100, SEO 100. Аудиты выполнены на опубликованной HTTPS-версии 19 декабря 2026 года.
-- DevTools Console в Chrome показывала `0 messages in console`.
-- Nu HTML Checker (W3C) проверил опубликованную страницу 19 декабря 2026 года. JSON-ответ: `messages: []` — 0 ошибок и 0 предупреждений. Проверка повторена после трёх разметочных исправлений: добавлен скрытый заголовок секции, задан `role="region"` прокручиваемому контейнеру таблицы и текст-заглушка заголовку диалога.
-- `node --check` выполнен для `script.js` и `script.min.js` без ошибок. Python HTMLParser обработал HTML без исключений.
-- Safari запущен, открыл опубликованный сайт по HTTPS и отрисовал главную страницу. Firefox и Edge в доступных каталогах приложений отсутствуют, поэтому не запускались.
+Повторный Lighthouse 22 декабря 2026 года показал Performance 100 на Desktop и Mobile, Accessibility 92, Best Practices 100 и SEO 100 на обеих версиях. Баллы могут меняться между запусками.
 
-## Figma и ограничения
+## Figma и публикация
 
-[Редактируемый макет](https://www.figma.com/design/H4fdmKFVfhBU8Oft1dKtp6) содержит композиции Desktop / 1440 и Mobile / 390, компоненты с состояниями и отдельную спецификацию CSS tokens. Композиции воссозданы вручную и могут отличаться от сайта. Компоненты размещены отдельно.
+Макет содержит Desktop 1440, Mobile 390, компоненты и спецификацию CSS tokens. На бесплатном тарифе свойства доступны в панели Design; Dev Mode / Inspect требует платного доступа. При повторном обращении Figma вернула HTTP 403.
 
-На бесплатном тарифе свойства выбранных слоёв доступны в панели Design. Dev Mode / Inspect предлагает переход на платный тариф. Для спецификации используются свойства слоёв в панели Design и отдельная спецификация CSS tokens.
-
-## Финальная сверка
-
-GitHub Pages по HTTPS вернул HTTP 200. HTML, CSS, JS и SVG побайтово совпали с локальными файлами. Firefox и Edge в доступных каталогах приложений отсутствуют, проверки в них не проводились. Результаты прежних проверок выше сохранены.
+GitHub Actions публикует только файлы сайта. Паспорт и материалы защиты хранятся локально и в публичный репозиторий не включаются.

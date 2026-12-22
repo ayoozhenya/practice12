@@ -25,6 +25,7 @@ function createTag(label) {
   return tag;
 }
 
+// Создаём карточку проекта из данных и добавляем в неё кнопки.
 function createProjectCard(project) {
   const card = document.createElement('article');
   card.classList.add('project-card');
@@ -79,6 +80,7 @@ function updateProjectCount() {
   document.querySelector('#project-count').textContent = String(count);
 }
 
+// Показываем карточки, которые подходят под поиск и фильтр.
 function renderProjects() {
   const query = searchInput.value.trim().toLocaleLowerCase('ru');
   let visibleCount = 0;
@@ -94,6 +96,7 @@ function renderProjects() {
   updateTableControls();
 }
 
+// Синхронизируем кнопки таблицы с видимостью карточек.
 function updateTableControls() {
   document.querySelectorAll('tbody tr[data-project]').forEach((row) => {
     const card = projectList.querySelector(`[data-project-id="${row.dataset.project}"]`);
@@ -119,6 +122,7 @@ projects.forEach((project, index) => {
 });
 updateProjectCount();
 
+// Обрабатываем просмотр и удаление карточек одним обработчиком.
 projectList.addEventListener('click', (event) => {
   const action = event.target.closest('button[data-action]');
   if (!action) return;
@@ -148,6 +152,7 @@ document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape' && dialog.open) dialog.close();
 });
 
+// При выборе фильтра обновляем активную кнопку и список.
 document.querySelectorAll('.filter-button').forEach((button) => {
   button.addEventListener('click', () => {
     activeFilter = button.dataset.filter;
@@ -169,6 +174,7 @@ projectForm.addEventListener('input', () => {
 projectForm.addEventListener('change', () => {
   projectSubmit.disabled = !projectForm.checkValidity();
 });
+// Проверяем форму и создаём новую карточку без перезагрузки.
 projectForm.addEventListener('submit', (event) => {
   event.preventDefault();
   if (!projectForm.checkValidity()) {
@@ -211,6 +217,7 @@ projectForm.addEventListener('submit', (event) => {
 });
 
 const themeButton = document.querySelector('.theme-toggle');
+// Переключаем тему и сохраняем выбор в браузере.
 function setTheme(isDark) {
   document.body.classList.toggle('theme-dark', isDark);
   themeButton.setAttribute('aria-pressed', String(isDark));
@@ -220,6 +227,7 @@ function setTheme(isDark) {
 try { setTheme(localStorage.getItem('portfolio-theme') === 'dark'); } catch (error) { setTheme(false); }
 themeButton.addEventListener('click', () => setTheme(!document.body.classList.contains('theme-dark')));
 
+// Строки таблицы можно выделять мышью или клавиатурой.
 document.querySelectorAll('tbody tr:not(.group-row)').forEach((row) => {
   row.setAttribute('aria-pressed', 'false');
   const toggleSelection = () => {

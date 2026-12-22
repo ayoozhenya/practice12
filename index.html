@@ -16,6 +16,7 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <!-- Шапка сайта и навигация -->
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#home" aria-label="На главную">Е.Н. <span>/</span> DEV</a>
@@ -25,7 +26,9 @@
       <button class="theme-toggle" type="button" aria-label="Включить тёмную тему" aria-pressed="false"><span class="theme-icon" aria-hidden="true">◐</span><span class="theme-label">Тема</span></button>
     </div>
   </header>
+  <!-- Основное содержимое страницы -->
   <main id="main">
+    <!-- Первый экран с кратким представлением -->
     <section class="hero container" id="home" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow"><span class="status-dot"></span> Учусь создавать веб</p>
@@ -37,11 +40,14 @@
       <div class="hero-art" aria-label="Абстрактная иллюстрация кода" role="img"><div class="art-top"><span>ПОРТФОЛИО / 2026</span><span>01 — 04</span></div><div class="art-grid"><span class="art-number">{</span><span class="art-word">build<br>with care<span class="accent-dot">.</span></span><span class="art-lines">&lt;html&gt;<br>&nbsp;&nbsp;curiosity<br>&nbsp;&nbsp;meets code<br>&lt;/html&gt;</span><span class="art-number closing">}</span></div><div class="art-bottom"><span>ПРОЕКТИРУЮ · ИЗУЧАЮ · СОЗДАЮ</span><span>↗</span></div></div>
     </section>
     <section class="intro-band"><div class="container intro-inner"><h2 class="sr-only">Мой подход</h2><p>01 / ПОДХОД</p><p>Мне интересны веб-продукты, в которых <strong>структура, логика и детали</strong> работают вместе.</p><span aria-hidden="true">✳</span></div></section>
+    <!-- Информация об авторе -->
     <section class="section container about-section" id="about" aria-labelledby="about-title">
       <div class="section-heading"><p class="eyebrow">01 — немного обо мне</p><h2 id="about-title">Учусь делать<br>веб полезным.</h2></div>
       <div class="about-copy"><p>Меня зовут Евгений Немцев. Я учусь создавать сайты и небольшие приложения: продумываю структуру, пишу интерфейс и разбираюсь с данными.</p><p>В учебных проектах практикую HTML, CSS, JavaScript, Python, Flask, PHP и SQL. Мне интересны веб-разработка, программирование и базы данных.</p><ul class="about-facts"><li><span>Группа</span><strong>БПИ-24-РП-2</strong></li><li><span>Любимые предметы</span><strong>Веб, код, базы данных</strong></li><li><span>Увлечения</span><strong>Технологии и игры</strong></li></ul></div>
     </section>
+    <!-- Навыки и технологии -->
     <section class="skills-section" id="skills" aria-labelledby="skills-title"><div class="container"><div class="section-heading skills-heading"><p class="eyebrow">02 — инструменты</p><h2 id="skills-title">Технологии,<br>с которыми работаю.</h2></div><div class="skill-grid"><article class="skill-card"><span class="skill-index">01</span><h3>Интерфейс</h3><p>Семантическая разметка, стили и интерактивность в браузере.</p><ul><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul></article><article class="skill-card"><span class="skill-index">02</span><h3>Серверная часть</h3><p>Учебная практика с обработкой запросов и пользовательскими сценариями.</p><ul><li>Python</li><li>Flask</li><li>PHP</li></ul></article><article class="skill-card"><span class="skill-index">03</span><h3>Данные и инструменты</h3><p>Начинаю осваивать хранение данных и работу с версиями проекта.</p><ul><li>SQL</li><li>Git</li><li>VS Code</li></ul></article></div></div></section>
+    <!-- Каталог проектов и форма добавления -->
     <section class="section container projects-section" id="projects" aria-labelledby="projects-title"><div class="projects-top"><div class="section-heading"><p class="eyebrow">03 — избранные работы</p><h2 id="projects-title">Учусь, создавая.</h2></div><p class="projects-note">Три учебных проекта, в которых я пробовал разные инструменты и подходы.</p></div>
       <div class="project-controls"><div class="filter-list" role="group" aria-label="Фильтр по технологии"><button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Все <span>03</span></button><button class="filter-button" type="button" data-filter="Python" aria-pressed="false">Python</button><button class="filter-button" type="button" data-filter="PHP" aria-pressed="false">PHP</button><button class="filter-button" type="button" data-filter="Flask" aria-pressed="false">Flask</button></div><label class="search-box"><span class="sr-only">Поиск проектов</span><span aria-hidden="true">⌕</span><input id="project-search" type="search" placeholder="Найти проект" autocomplete="off"></label></div>
       <div class="project-grid" id="project-list" aria-live="polite"></div><p class="empty-state" id="empty-state" hidden>По вашему запросу проектов нет. Попробуйте изменить фильтр.</p>
@@ -56,6 +62,7 @@
         </form>
       </div>
     </section>
+    <!-- Таблица с управлением видимостью проектов -->
     <section class="table-section" id="project-table" aria-labelledby="table-title"><div class="container"><div class="projects-top table-heading"><div class="section-heading"><p class="eyebrow">04 — каталог работ</p><h2 id="table-title">Проекты в деталях.</h2></div><p class="projects-note">Нажмите на строку, чтобы выделить её. Статус можно переключить.</p></div><div class="table-wrap" tabindex="0" role="region" aria-label="Прокручиваемая таблица проектов"><table><caption class="sr-only">Список учебных проектов, технологий и статусов</caption><thead><tr><th scope="col">Проект</th><th scope="col">Направление</th><th scope="col">Технологии</th><th scope="col">Формат</th><th scope="col">Статус</th><th scope="col">Действие</th></tr></thead><tbody>
       <tr class="group-row"><th scope="rowgroup" colspan="6">Веб-приложения</th></tr>
       <tr tabindex="0" data-project="quiz-app"><th scope="row">Quiz App</th><td>Викторины</td><td>Flask, Python, SQL</td><td rowspan="2">Веб</td><td><span class="table-status">Учебный</span></td><td><button class="row-toggle" type="button">Скрыть</button></td></tr>
@@ -68,9 +75,12 @@
       <tr tabindex="0" data-project="quiz-app"><th scope="row">Quiz App</th><td>Таблица результатов</td><td>Flask, SQL</td><td>Веб</td><td><span class="table-status">Учебный</span></td><td><button class="row-toggle" type="button">Скрыть</button></td></tr>
       <tr tabindex="0" data-project="photo-album"><th scope="row">Photo Album</th><td>Вёрстка страниц</td><td>HTML, CSS</td><td>Веб</td><td><span class="table-status">Учебный</span></td><td><button class="row-toggle" type="button">Скрыть</button></td></tr>
       </tbody><tfoot><tr><th colspan="5" scope="row">Проектов в карточках</th><td id="project-count">3</td></tr></tfoot></table></div><p class="table-hint">Кнопка в строке скрывает или показывает соответствующую карточку в списке проектов.</p></div></section>
+    <!-- Форма обратной связи -->
     <section class="contact-section" id="contact" aria-labelledby="contact-title"><div class="container contact-layout"><div class="contact-copy"><p class="eyebrow">05 — на связи</p><h2 id="contact-title">Есть вопрос<br>или идея?</h2><p>Напишите мне — форма проверит заполнение и покажет результат прямо на странице.</p><p class="contact-mail">Email для связи пока не указан</p><p class="personal-note">Добавьте свой действующий адрес перед публикацией.</p></div><form class="contact-form" id="contact-form" novalidate><div class="form-row"><label>Ваше имя<input name="name" type="text" placeholder="Как к вам обращаться" minlength="2" required></label><label>Email<input name="email" type="email" placeholder="name@example.com" required></label></div><div class="form-row"><label>Сколько вам лет?<input name="age" type="number" min="10" max="120" placeholder="Возраст" required></label><label>Тема<select name="topic" required><option value="" selected disabled>Выберите тему</option><option>Вопрос о проекте</option><option>Предложение</option><option>Другое</option></select></label></div><fieldset><legend>Как удобнее ответить?</legend><label class="choice"><input type="radio" name="reply" value="email" checked> По email</label><label class="choice"><input type="radio" name="reply" value="other"> Другой способ</label></fieldset><label>Сообщение<textarea name="message" rows="4" placeholder="Пара слов о вашем вопросе" minlength="10" required></textarea></label><label class="choice consent"><input type="checkbox" name="consent" required> Согласен(на) на обработку данных для ответа</label><button class="button button-light" type="submit" disabled>Отправить сообщение <span aria-hidden="true">→</span></button><p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p></form></div></section>
   </main>
+  <!-- Подвал страницы -->
   <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="#home">Е.Н. <span>/</span> DEV</a><p>Учебное портфолио · Практика №12</p><a href="#home">Наверх ↑</a><span>© 2026</span></div></footer>
+  <!-- Окно с подробностями проекта -->
   <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title"><button class="dialog-close" type="button" aria-label="Закрыть окно">×</button><p class="eyebrow" id="dialog-type"></p><h2 id="dialog-title">Подробности проекта</h2><p id="dialog-description"></p><div class="dialog-tags" id="dialog-tags"></div></dialog>
 </body>
 </html>
