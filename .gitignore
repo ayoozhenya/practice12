@@ -14,3 +14,21 @@ node_modules/
 
 # Local previews and temporary output
 .preview/
+
+# Local submission materials
+PASSPORT.DOCX
+screenshots/
+*.zip
+_site/
+
+# Private submission materials
+*.docx
+*.DOCX
+*.pdf
+*.PDF
+*.zip
+FINAL/
+screenshots/
+__MACOSX/
+._*
+_site/
